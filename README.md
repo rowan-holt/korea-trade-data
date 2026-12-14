@@ -1,0 +1,49 @@
+# Korea trade data (monthly, by product and country)
+
+South Korea's exports and imports in US dollars, tidied into plain CSV files.
+Source: Korea Customs Service, published through data.go.kr. Updated 2026-12-14, latest full month 2026-11.
+
+Charts and plain-English notes for each product live at [holtnews.com/en/trade](https://holtnews.com/en/trade/index.html?from=github).
+
+## Files
+
+| File | Rows | What it holds |
+|---|---|---|
+| `data/total_monthly.csv` | 37 | Korea's total exports and imports per month |
+| `data/products_monthly.csv` | 812 | Monthly exports/imports per product, in dollars and kilograms |
+| `data/products_by_country_12m.csv` | 330 | Last 12 months by product and partner country |
+| `data/countries_monthly.csv` | 629 | Monthly trade with major partner countries |
+
+Values are in US dollars. A product is the sum of its HS code prefix, so a product line here can differ from the
+"10 major items" in customs press releases, which use a different grouping.
+
+## Products
+
+| Product | HS code | Page |
+|---|---|---|
+| Semiconductors (integrated circuits) | 8542 | [https://holtnews.com/en/trade/semiconductors.html](https://holtnews.com/en/trade/semiconductors.html?from=github) |
+| Passenger cars | 8703 | [https://holtnews.com/en/trade/cars.html](https://holtnews.com/en/trade/cars.html?from=github) |
+| Auto parts | 8708 | [https://holtnews.com/en/trade/auto-parts.html](https://holtnews.com/en/trade/auto-parts.html?from=github) |
+| Refined petroleum products | 2710 | [https://holtnews.com/en/trade/refined-petroleum.html](https://holtnews.com/en/trade/refined-petroleum.html?from=github) |
+| Ships | 8901 | [https://holtnews.com/en/trade/ships.html](https://holtnews.com/en/trade/ships.html?from=github) |
+| Batteries | 8507 | [https://holtnews.com/en/trade/batteries.html](https://holtnews.com/en/trade/batteries.html?from=github) |
+| Iron and steel | 72 | [https://holtnews.com/en/trade/steel.html](https://holtnews.com/en/trade/steel.html?from=github) |
+| Phones and telecom equipment | 8517 | [https://holtnews.com/en/trade/phones.html](https://holtnews.com/en/trade/phones.html?from=github) |
+| Cosmetics | 3304 | [https://holtnews.com/en/trade/cosmetics.html](https://holtnews.com/en/trade/cosmetics.html?from=github) |
+| Instant noodles (ramyeon) | 190230 | [https://holtnews.com/en/trade/ramen.html](https://holtnews.com/en/trade/ramen.html?from=github) |
+| Laver (gim, dried seaweed) | 121221 | [https://holtnews.com/en/trade/laver.html](https://holtnews.com/en/trade/laver.html?from=github) |
+| Kimchi | 2005991000 | [https://holtnews.com/en/trade/kimchi.html](https://holtnews.com/en/trade/kimchi.html?from=github) |
+| Cigarettes | 2402 | [https://holtnews.com/en/trade/tobacco.html](https://holtnews.com/en/trade/tobacco.html?from=github) |
+| Medicines | 3004 | [https://holtnews.com/en/trade/pharmaceuticals.html](https://holtnews.com/en/trade/pharmaceuticals.html?from=github) |
+| Biopharmaceuticals | 3002 | [https://holtnews.com/en/trade/biopharma.html](https://holtnews.com/en/trade/biopharma.html?from=github) |
+| Ginseng | 121120 | [https://holtnews.com/en/trade/ginseng.html](https://holtnews.com/en/trade/ginseng.html?from=github) |
+| Sauces (gochujang, soy sauce, etc.) | 2103 | [https://holtnews.com/en/trade/sauces.html](https://holtnews.com/en/trade/sauces.html?from=github) |
+| Cookies, crackers and baked snacks | 1905 | [https://holtnews.com/en/trade/snacks.html](https://holtnews.com/en/trade/snacks.html?from=github) |
+| Coffee preparations (instant coffee mix) | 210112 | [https://holtnews.com/en/trade/coffee-mix.html](https://holtnews.com/en/trade/coffee-mix.html?from=github) |
+| Strawberries | 081010 | [https://holtnews.com/en/trade/strawberries.html](https://holtnews.com/en/trade/strawberries.html?from=github) |
+| Soju and other spirits | 220890 | [https://holtnews.com/en/trade/soju.html](https://holtnews.com/en/trade/soju.html?from=github) |
+| Tires | 4011 | [https://holtnews.com/en/trade/tires.html](https://holtnews.com/en/trade/tires.html?from=github) |
+
+## Use
+
+Free to use. A link back to the source and to [holtnews.com](https://holtnews.com/en/trade/index.html?from=github) is appreciated.
