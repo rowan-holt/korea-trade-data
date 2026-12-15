@@ -1,7 +1,7 @@
 # Korea trade data (monthly, by product and country)
 
 South Korea's exports and imports in US dollars, tidied into plain CSV files.
-Source: Korea Customs Service, published through data.go.kr. Updated 2026-12-15, latest full month 2026-11.
+Source: Korea Customs Service, published through data.go.kr. Updated 2026-12-16, latest full month 2026-11.
 
 Charts and plain-English notes for each product live at [holtnews.com/en/trade](https://holtnews.com/en/trade/index.html?from=github).
 
