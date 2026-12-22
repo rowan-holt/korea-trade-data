@@ -47,5 +47,8 @@ Values are in US dollars. A product is the sum of its HS code prefix, so a produ
 ## Use
 
 Also on Kaggle: [Korea Trade: Monthly Exports & Imports by Product](https://www.kaggle.com/datasets/rowanholt/korea-trade-monthly-exports-and-imports-by-product) (pulled from this repository weekly).
+On Hugging Face: [holtnews/korea-trade-data](https://huggingface.co/datasets/holtnews/korea-trade-data).
+
+To cite: HOLT NEWS, *Korea trade data: monthly exports and imports by product and country*, Zenodo, [doi:10.5281/zenodo.25519087](https://doi.org/10.5281/zenodo.25519087) (all versions).
 
 Free to use. A link back to the source and to [holtnews.com](https://holtnews.com/en/trade/index.html?from=github) is appreciated.
