@@ -13,6 +13,16 @@ Charts and plain-English notes for each product live at [holtnews.com/en/trade](
 | `data/products_monthly.csv` | 812 | Monthly exports/imports per product, in dollars and kilograms |
 | `data/products_by_country_12m.csv` | 330 | Last 12 months by product and partner country |
 | `data/countries_monthly.csv` | 629 | Monthly trade with major partner countries |
+| `data/products_price_volume.csv` | 812 | Each product's export change split into volume and price, with the price in won |
+
+### Price or volume?
+
+When exports of a product rise 20%, it matters whether Korea shipped more or was paid more per kilogram.
+`products_price_volume.csv` splits each month's year-on-year change in export value into a volume change (kilograms)
+and a unit value change (dollars per kilogram): (1 + value) = (1 + volume) x (1 + unit value).
+It then converts the unit value into won at that month's average exchange rate (European Central Bank reference rates),
+which is closer to what an exporter actually books. Unit value per kilogram is a rough price gauge: it also moves when the mix
+of goods inside an HS code changes, and it says little for goods not sold by weight, such as ships or chips.
 
 Values are in US dollars. A product is the sum of its HS code prefix, so a product line here can differ from the
 "10 major items" in customs press releases, which use a different grouping.
