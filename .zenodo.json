@@ -1,0 +1,8 @@
+{
+  "title": "Korea trade data: monthly exports and imports by product and country",
+  "upload_type": "dataset",
+  "description": "South Korea's exports and imports in US dollars, monthly from November 2023, tidied into plain CSV files by product (HS code prefix) and partner country. Source: Korea Customs Service, published through data.go.kr. Charts and notes for each product: https://holtnews.com/en/trade/",
+  "creators": [{"name": "HOLT NEWS"}],
+  "keywords": ["South Korea", "trade", "exports", "imports", "customs", "HS code", "monthly"],
+  "related_identifiers": [{"identifier": "https://holtnews.com/en/trade/", "relation": "isDocumentedBy", "scheme": "url"}]
+}
