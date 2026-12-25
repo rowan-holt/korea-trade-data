@@ -10,5 +10,5 @@ url: "https://holtnews.com/en/trade/"
 repository-code: "https://github.com/rowan-holt/korea-trade-data"
 license: CC0-1.0
 version: "2026.11"
-date-released: "2026-12-25"
+date-released: "2026-12-26"
 keywords: ["South Korea", "trade", "exports", "imports", "customs", "HS code"]
