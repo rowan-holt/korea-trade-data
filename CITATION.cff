@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Korea trade data: monthly exports and imports by product and country"
+authors:
+  - name: "HOLT NEWS"
+    website: "https://holtnews.com/en/"
+doi: 10.5281/zenodo.25519087
+url: "https://holtnews.com/en/trade/"
+repository-code: "https://github.com/rowan-holt/korea-trade-data"
+license: CC0-1.0
+version: "2026.11"
+date-released: "2026-12-25"
+keywords: ["South Korea", "trade", "exports", "imports", "customs", "HS code"]

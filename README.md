@@ -54,6 +54,38 @@ Values are in US dollars. A product is the sum of its HS code prefix, so a produ
 | Soju and other spirits | 220890 | [https://holtnews.com/en/trade/soju.html](https://holtnews.com/en/trade/soju.html?from=github) |
 | Tires | 4011 | [https://holtnews.com/en/trade/tires.html](https://holtnews.com/en/trade/tires.html?from=github) |
 
+## Quick start
+
+```python
+import pandas as pd
+
+base = "https://raw.githubusercontent.com/rowan-holt/korea-trade-data/main/data/"
+products = pd.read_csv(base + "products_monthly.csv", dtype={"hs_code": str})
+chips = products[products["product"] == "semiconductors"].set_index("month")["exports_usd"]
+print(chips.pct_change(12).tail())  # year-on-year change in chip exports
+```
+
+```r
+products <- read.csv("https://raw.githubusercontent.com/rowan-holt/korea-trade-data/main/data/products_monthly.csv",
+                     colClasses = c(hs_code = "character"))
+```
+
+## Columns
+
+| Column | Meaning |
+|---|---|
+| `month` | Calendar month, `YYYY-MM` |
+| `product` | Short product name used in this dataset (see the table above) |
+| `hs_code` | HS code prefix the product is summed over. Read it as text: some codes start with 0 |
+| `country_code`, `country` | ISO 3166-1 alpha-2 code and English name of the partner country |
+| `exports_usd`, `imports_usd` | Customs-cleared value in US dollars |
+| `exports_kg`, `imports_kg` | Net weight in kilograms (0 where customs reports none) |
+| `unit_value_usd_per_kg`, `unit_value_krw_per_kg` | Export value divided by weight, in dollars and in won |
+| `krw_per_usd` | Monthly average won per dollar |
+| `*_yoy_pct` | Change from the same month a year earlier, in percent |
+
+The newest month can be revised by customs in later releases; each update here replaces the whole file.
+
 ## Use
 
 Also on Kaggle: [Korea Trade: Monthly Exports & Imports by Product](https://www.kaggle.com/datasets/rowanholt/korea-trade-monthly-exports-and-imports-by-product) (pulled from this repository weekly).
@@ -61,4 +93,4 @@ On Hugging Face: [holtnews/korea-trade-data](https://huggingface.co/datasets/hol
 
 To cite: HOLT NEWS, *Korea trade data: monthly exports and imports by product and country*, Zenodo, [doi:10.5281/zenodo.25519087](https://doi.org/10.5281/zenodo.25519087) (all versions).
 
-Free to use. A link back to the source and to [holtnews.com](https://holtnews.com/en/trade/index.html?from=github) is appreciated.
+Released under [CC0 1.0](LICENSE). A link back to the source and to [holtnews.com](https://holtnews.com/en/trade/index.html?from=github) is appreciated.
