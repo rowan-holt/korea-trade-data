@@ -1,7 +1,7 @@
 # Korea trade data (monthly, by product and country)
 
 South Korea's exports and imports in US dollars, tidied into plain CSV files.
-Source: Korea Customs Service, published through data.go.kr. Updated 2026-12-31, latest full month 2026-11.
+Source: Korea Customs Service, published through data.go.kr. Updated 2027-01-01, latest full month 2026-12.
 
 Charts and plain-English notes for each product live at [holtnews.com/en/trade](https://holtnews.com/en/trade/index.html?from=github).
 
@@ -10,10 +10,10 @@ Charts and plain-English notes for each product live at [holtnews.com/en/trade](
 | File | Rows | What it holds |
 |---|---|---|
 | `data/total_monthly.csv` | 37 | Korea's total exports and imports per month |
-| `data/products_monthly.csv` | 812 | Monthly exports/imports per product, in dollars and kilograms |
+| `data/products_monthly.csv` | 790 | Monthly exports/imports per product, in dollars and kilograms |
 | `data/products_by_country_12m.csv` | 330 | Last 12 months by product and partner country |
-| `data/countries_monthly.csv` | 629 | Monthly trade with major partner countries |
-| `data/products_price_volume.csv` | 812 | Each product's export change split into volume and price, with the price in won |
+| `data/countries_monthly.csv` | 612 | Monthly trade with major partner countries |
+| `data/products_price_volume.csv` | 790 | Each product's export change split into volume and price, with the price in won |
 
 ### Price or volume?
 
